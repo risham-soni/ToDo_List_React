@@ -1,16 +1,56 @@
-# React + Vite
+# React To-Do List Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive To-Do List web application built using **React** and **Vite**. This project allows users to manage their daily tasks efficiently with a clean and intuitive interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Add New Tasks:** Easily add new tasks to your to-do list.
+- **Delete Tasks:** Remove individual tasks when they are no longer needed.
+- **Mark as Done:** Cross out specific tasks once they are completed.
+- **Mark All as Done:** A convenient button to mark every task in the list as completed at once.
+- **Unique IDs:** Uses the `uuid` library to ensure every task has a unique identifier for reliable rendering and deletion.
+- **Dynamic State:** Built entirely with React functional components and the `useState` hook.
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** - Frontend library for building user interfaces.
+- **Vite** - Next-generation frontend tooling for fast builds and hot module replacement.
+- **JavaScript (ES6+)** - Core programming language.
+- **CSS** - For custom styling.
+- **uuid** - For generating unique task identifiers.
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/App.jsx` - The main application container.
+- `src/TodoList.jsx` - The core component handling all the to-do list logic and rendering.
+- `src/index.css` & `src/App.css` - Stylesheets for the application.
+
+## 💻 Getting Started
+
+### Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation
+
+1. Open your terminal in the project directory.
+2. Install the necessary dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the App Locally
+
+To start the development server, run:
+```bash
+npm run dev
+```
+Then, open the provided local URL (usually `http://localhost:5173`) in your web browser.
+
+## 🤝 Contributing
+
+Feel free to fork this repository and add your own features like:
+- Local Storage support to save tasks after refreshing.
+- Task editing capabilities.
+- Categorizing tasks.
+- A Dark Mode UI.
